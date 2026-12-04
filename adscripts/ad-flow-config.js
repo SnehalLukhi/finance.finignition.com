@@ -17,8 +17,8 @@
  * ========================================================================== */
 window.SITE = window.SITE || {
   host: 'quiztonic.online',
-  gamNetworkCode: '23390517171',
-  adDomain: 'quiztonic.online',
+  gamNetworkCode: '23395801516',
+  adDomain: 'finignition.com',
   adsEnabled: true,
   adFlowEnabled: true,
 
